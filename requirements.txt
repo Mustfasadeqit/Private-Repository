@@ -1,0 +1,7 @@
+python-telegram-bot
+tweepy
+instagrapi
+Flask
+pandas
+openpyxl
+python-dotenv
